@@ -38,13 +38,13 @@ local function luavm_getfflag(FVariable: string)
     if not FVariable then return end
     local stripped = strip_name(FVariable)
     if not offsets_table[stripped] then return end
-    if string.find(FVariable, "Int") then -- dword
+    if string.find(FVariable, "Int") then
         return memory_read("int", base + offsets_table[stripped])
-    elseif string.find(FVariable, "String") then -- utf8
+    elseif string.find(FVariable, "String") then
         return memory_read("string", base + offsets_table[stripped])
-    elseif string.find(FVariable, "Flag") then -- byte
+    elseif string.find(FVariable, "Flag") then
         return memory_read("byte", base + offsets_table[stripped]) == 1
-    elseif string.find(FVariable, "Log") then -- byte
+    elseif string.find(FVariable, "Log") then
         return memory_read("byte", base + offsets_table[stripped])
     end
 end
