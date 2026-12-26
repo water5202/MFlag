@@ -47,6 +47,7 @@ local function luavm_getfflag(FVariable: string)
     elseif string.find(FVariable, "Log") then
         return memory_read("byte", base + offsets_table[stripped])
     end
+    return nil
 end
 
 _G.flag_offsets = nil
