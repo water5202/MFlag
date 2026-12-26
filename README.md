@@ -10,7 +10,7 @@ luavm_getfflag("DFFlagDebugDisplayFPS") --> returns true
 ```
 You must include the prefix by default (auto detect).
 # What format for my offsets
-The format you should use in your dump<br>
+The json format you should use in your dump<br>
 ```json
 {
   "FFlagOffsets": {
