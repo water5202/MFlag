@@ -8,4 +8,4 @@ loadstring(game:HttpGet("https://raw.githubusercontent.com/water5202/MFlag/refs/
 luavm_setfflag("DFFlagDebugDisplayFPS", true)
 luavm_getfflag("DFFlagDebugDisplayFPS") --> returns true
 ```
-You must include the header by default (auto detect).
+You must include the prefix by default (auto detect).
