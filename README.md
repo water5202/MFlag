@@ -12,7 +12,6 @@ You must include the prefix by default (auto detect).
 # What format for my offsets
 The format you should use in your dump<br>
 `json
-{
 "FFlagOffsets": {
   "FFlags": {
      "DebugDisplayFPS": 141471274
