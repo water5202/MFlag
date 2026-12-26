@@ -3,3 +3,9 @@ Add your fflag offsets with ```_G.flag_offsets = "someflagoffsets"```, specifica
 _G.flag_offsets = "fflags.json"
 loadstring(game:HttpGet("https://raw.githubusercontent.com/water5202/MFlag/refs/heads/main/MFlag.luau"))()
 ```
+# How to use
+```lua
+luavm_setfflag("DFFlagDebugDisplayFPS", true)
+luavm_getfflag("DFFlagDebugDisplayFPS") --> returns true
+```
+You must include the header by default (auto detect).
